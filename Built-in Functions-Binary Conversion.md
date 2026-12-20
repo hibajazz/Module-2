@@ -17,9 +17,8 @@ print(binary_value)
 ```
 
 ## Output
-```
-0b10000
-```
+<img width="1135" height="97" alt="image" src="https://github.com/user-attachments/assets/3221773a-a3b2-4605-8831-34149cbe1a89" />
+
 
 ## Result
 The Python program to assign an integer value to a variable, convert it into its binary equivalent using the built-in bin() function, and print the result was successfully executed, and the output was verified.
