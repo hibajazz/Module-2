@@ -21,12 +21,8 @@ result(num1,num2)
 ```
 
 ## Output
-```
-Enter the first integer: 17
-Enter the second integer: 5
-Modulo result: 2
+<img width="1333" height="176" alt="image" src="https://github.com/user-attachments/assets/8636227d-7680-4a7c-8572-78495128619f" />
 
-```
 
 ## Result
 The Python program to define a function that computes the modulo of two user-provided integers using the % operator and displays the output was successfully executed, and the output was verified.
